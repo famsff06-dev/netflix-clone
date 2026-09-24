@@ -1,0 +1,496 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  font-family:
+    "Netflix Sans",
+    "Helvetica Neue",
+    "Segoe UI",
+    Roboto Ubuntu,
+    sans-serif;
+}
+
+.main {
+  background-image: url(https://assets.nflxext.com/ffe/siteui/vlv3/435e8bb8-7f1b-49cb-8da8-bff997124294/web/PK-en-20260511-TRIFECTA-perspective_af54c279-49a5-45a8-a888-f42f8293f2c7_large.jpg),linear-gradient(12deg, rgba(0, 0, 0, 0.8500) 36.00%, rgba(0, 0, 0, 0.8465) 40.58%, rgba(0, 0, 0, 0.8361) 45.17%, rgba(0, 0, 0, 0.8187) 49.75%, rgba(0, 0, 0, 0.7944) 54.33%, rgba(0, 0, 0, 0.7632) 58.92%, rgba(0, 0, 0, 0.7250) 63.50%, rgba(0, 0, 0, 0.6868) 68.08%, rgba(0, 0, 0, 0.6556) 72.67%, rgba(0, 0, 0, 0.6313) 77.25%, rgba(0, 0, 0, 0.6139) 81.83%, rgba(0, 0, 0, 0.6035) 86.42%, rgba(0, 0, 0, 0.6000) 91.00%);
+  background-size: cover;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  min-height: 95vh;
+  position: relative;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: 0 0 25px 5px rgba(0, 0, 0, 0.8);
+  /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; */
+}
+
+.main .box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  /* opacity: 0.59; */
+  background-color: rgba(0, 0, 0, 0.59);
+  min-height: 95vh;
+  width: 100%;
+  position:absolute;
+    inset:0;
+    background:black;
+    opacity:.65;
+  /* background-color: black; */
+}
+
+/* 
+span img {
+    padding-left: 6rem;
+    padding-bottom: 10rem;
+
+} */
+/* .logo {
+    display: flex;
+    flex-direction: flex-start;
+} */
+
+nav {
+  position: relative;
+  z-index: 7;
+  display: flex;
+  /* gap: 60rem; */
+  justify-content: space-between;
+  align-items: center;
+  max-width: 60vw;
+  width: 90%;
+  /* Responsive scaling on small screens */
+  max-width: 1200px;
+  /* Upper limit for massive screens */
+  height: 13vh;
+  padding: 1rem;
+  /* background-color: black; */
+  margin: auto;
+}
+
+nav div button {
+  background-color: rgba(244, 25, 36, 0.8);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.box1 .heading {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-indent: 0px;
+  font-size: 56px;
+  /* font-optical-sizing: auto; */
+  text-align: center;
+  font-weight: 900;
+  font-stretch: 100%;
+  color: white;
+  /* font-family: 'Martel Sans', sans-serif; */
+  font-family:
+    "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+  text-emphasis-position: auto;
+  text-decoration: auto;
+  height: 100%;
+  /* Responsive scaling on small screens */
+  flex-direction: column;
+  padding-top: 10%;
+  /* Upper limit for massive screens */
+  padding-right: 25%;
+  padding-left: 25%;
+}
+
+.box1 .subheading {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-indent: 50px;
+  font-size: 1.4rem;
+  text-align: center;
+  color: white;
+  font-family: "Martel Sans", sans-serif;
+  height: 100%;
+  /* Responsive scaling on small screens */
+  flex-direction: column;
+  padding-top: 1%;
+  /* Upper limit for massive screens */
+  font-weight: bold;
+}
+
+.box1 .description {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-indent: 50px;
+  font-size: 1rem;
+  text-align: center;
+  color: white;
+  font-family: "Martel Sans", sans-serif;
+  height: 100%;
+  /* Responsive scaling on small screens */
+  flex-direction: column;
+  padding-top: 2%;
+  /* Upper limit for massive screens */
+  font-weight: 500;
+}
+
+.box1 .input {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-indent: 50px;
+  font-size: 1.1rem;
+  text-align: center;
+  color: white;
+  font-family: "Martel Sans", sans-serif;
+  height: 100%;
+  /* Responsive scaling on small screens */
+  flex-direction: row;
+  padding-top: 1%;
+  /* Upper limit for massive screens */
+  font-weight: 500;
+}
+
+.get {
+  background-color: rgba(228, 6, 17, 0.8);
+  font-stretch: condensed;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  font-size: 24px;
+  font-family:
+    "Netflix Sans",
+    "Helvetica Neue",
+    "Segoe UI",
+    Roboto Ubuntu,
+    sans-serif;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  padding: 25px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  width: 200px;
+  margin-left: 0.7rem;
+}
+
+input {
+  padding: 0.5rem;
+  font-size: 1rem;
+  font-family:
+    "Netflix Sans",
+    "Helvetica Neue",
+    "Segoe UI",
+    Roboto Ubuntu,
+    sans-serif;
+  border-radius: 5px;
+  border: none;
+  padding: 15px 10px;
+  width: 380px;
+  font-weight: 500;
+  /* height: 48px; */
+  background-color: rgba(23, 23, 23, 0.7);
+  color: white;
+  border: 0.6px solid rgba(255, 255, 255, 0.7);
+}
+
+.separation {
+  height: 1vh;
+  background-color: rgba(255, 0, 111, 0.707);
+}
+
+.line {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+  padding-left: 6rem;
+  margin-left: 2rem;
+  position: relative;
+  z-index: 7;
+  margin-bottom: 1rem;
+}
+
+.flex {
+  display: flex;
+  justify-content: space-around;
+  padding-left: 6rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+
+}
+
+/* 1. The Parent Container */
+.card-container {
+  position: relative;
+  /* Acts as the anchor point for the number */
+  width: 300px;
+  /* Set your desired card width */
+  display: inline-block;
+}
+
+/* 2. The Image */
+.card-image {
+  width: 180px;
+  height: 270px;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  /* background-size: cover;
+  background-position: center; */
+  border-radius: 8px;
+  /* Smooth corners like streaming platforms */
+}
+
+.card-container:hover {
+  transform: scale(1.05);
+  /* Slight zoom on hover */
+  transition: transform 0.2s ease;
+  /* Smooth transition */
+}
+
+/* 3. The Top 10% Ranking Number Effect */
+.ranking-number {
+  position: absolute;
+  bottom: 5%;
+  /* Pushes it up from the bottom */
+  left: -25px;
+  /* Pulls it slightly outside the left edge */
+
+  /* Typography & Sizing */
+  font-family: "Arial Black", sans-serif;
+  font-size: 120px;
+  /* Massive font size */
+  font-weight: 900;
+  line-height: 1;
+
+  /* The Styling Magic */
+  color: #000000;
+  /* Solid black fill color */
+
+  /* Creates the crisp white outline effect */
+  -webkit-text-stroke: 3px #ffffff;
+  text-box-edge: 3px #ffffff;
+
+  /* High z-index ensures it sits safely on top of the image */
+  z-index: 10;
+
+  /* Optional: Prevents users from accidentally selecting the text */
+  user-select: none;
+}
+
+.more {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding-top: 3rem;
+  padding-bottom: 1px;
+  margin-bottom: 0.1rem;
+  padding-left: 6rem;
+  margin-left: 2rem;
+  position: relative;
+  z-index: 7;
+  margin-bottom: 1rem;
+}
+
+.reason-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  padding-left: 6rem;
+  padding-right: 6rem;
+  gap: 1rem;
+}
+
+/* .feature-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin: 2rem 0;
+  padding: 1rem;
+  background-color: rgba(0, 0, 0, 0.7);
+  border-radius: 8px;
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  text-align: start;
+  
+} */
+
+.feature-card { 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  flex-direction: column; 
+  margin: 2rem 0; 
+  padding: 1rem; 
+  border-radius: 8px; 
+  color: white; 
+  text-align: start; 
+
+  /* 1. Base Color Variable */ 
+  --base-red: rgba(228, 6, 17, 0.8); 
+
+  /* 2. Color Mix Shades */ 
+  --light-shade: color-mix(in srgb, var(--base-red), white 20%); 
+  --dark-shade: color-mix(in srgb, var(--base-red), black 70%); 
+  --gradient-shade: linear-gradient(125deg, var(--light-shade), var(--dark-shade)); 
+
+  /* 3. Actual Shading Apply (Ye missing tha) */
+  background: var(--gradient-shade); 
+
+  /* Shading ke mutabiq pyara border */
+  border: 1px solid color-mix(in srgb, var(--light-shade), transparent 50%);
+}
+
+.card-icon{
+  height: 50px;
+  width: 50px;
+  position: relative;
+  z-index: 7;
+  display: flex;
+  justify-content:flex-end;
+}
+
+.fax{
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+  padding-left: 6rem;
+  margin-left: 2rem;
+  position: relative;
+  z-index: 7;
+  margin-bottom: 1rem;
+}
+
+.faq-item {
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+.faq-container {
+  padding-left: 6rem;
+  padding-right: 6rem;
+}
+.faq-question {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-align: left;
+  width: 100%;
+  padding: 1rem 0;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+}
+
+.plus{
+  font-size: larger;
+  border: none;
+  color: white;
+  font-size: 1.6rem;
+  font-weight: bold;
+  padding-left: 1rem;
+  cursor: pointer;
+}
+
+.faq-answer {
+  max-height:0px;
+  overflow:hidden;
+  transition: max-height 0.3s ease;
+  color: white;
+  font-size: 1.3rem;
+  padding: 0.3rem 0;
+}
+
+.faq-answer.show {
+  max-height:700px;
+}
+
+.input{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding-left: 6rem;
+  padding-right: 6rem;
+}
+
+.description {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-indent: 50px;
+  font-size: 1rem;
+  text-align: center;
+  color: white;
+  font-family: "Martel Sans", sans-serif;
+  height: 100%;
+  /* Responsive scaling on small screens */
+  flex-direction: column;
+  padding-top: 2%;
+  padding-bottom: 2%;
+  /* Upper limit for massive screens */
+  font-weight: 500;
+}
+
+.offer{
+   position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-indent: 50px;
+  font-size: 1rem;
+  text-align: center;
+  color: white;
+  font-family: "Martel Sans", sans-serif;
+  height: 100%;
+  /* Responsive scaling on small screens */
+  flex-direction: column;
+  padding-top: 2%;
+  padding-left: 6rem;
+  padding-right: 6rem;
+  /* Upper limit for massive screens */
+  font-weight: 500;
+}
+
+.footer {
+  background-color: black;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+  font-size: 0.9rem;
+  font-family:
+    "Netflix Sans",
+    "Helvetica Neue",
+    "Segoe UI",
+    Roboto Ubuntu,
+    sans-serif;
+}
+
+
+
+
